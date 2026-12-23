@@ -1,7 +1,5 @@
 # Versatile-GUI-Calculator
 
-# Versatile GUI Calculator
-
 A multifunctional calculator toolkit developed using Python and Tkinter. The project consists of separate Python files for individual tools, integrated through `main.py`.
 
 ## Requirements
