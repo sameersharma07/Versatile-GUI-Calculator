@@ -1,4 +1,8 @@
-# Versatile-GUI-Calculato
+# Versatile-GUI-Calculator
+
+# Versatile GUI Calculator
+
+A multifunctional calculator toolkit developed using Python and Tkinter. The project consists of separate Python files for individual tools, integrated through `main.py`.
 
 ## Requirements
 
@@ -11,27 +15,27 @@
   - requests
   - Pillow
 
-### Installation
+## Installation
 
-1. Clone the repository:
+Clone the repository:
 
-   ```bash
-   git clone <repository-url>
-   ```
+```bash
+git clone https://github.com/sameersharma07/Versatile-GUI-Calculator.git
+```
 
-2. Navigate to the project directory:
+Navigate to the project directory:
 
-   ```bash
-   cd <project-folder>
-   ```
+```bash
+cd Versatile-GUI-Calculator
+```
 
-3. Install the required libraries:
+Install the required libraries:
 
-   ```bash
-   pip install matplotlib numpy sympy requests pillow
-   ```
+```bash
+pip install matplotlib numpy sympy requests pillow
+```
 
-### Run the Application
+## How to Run
 
 Run the following command from the project directory:
 
@@ -39,4 +43,4 @@ Run the following command from the project directory:
 python main.py
 ```
 
-**Note:** Tkinter is generally included with standard Python installations. An internet connection may be required for live market data.
+**Note:** Tkinter is generally included with Python installations. An internet connection may be required for live market data.
